@@ -10,16 +10,20 @@ This repository contains the supplementary material for **End-to-End Self-Superv
 
 ## Document
 
-- **Version:** v1.0
-- **PDF:** [DNR_Supplementary_Material.pdf](DNR_Supplementary_Material.pdf)
+- **Version:** v1.1
+- **PDF:** [DNR_Supplementary_Material_v1.1.pdf](DNR_Supplementary_Material_v1.1.pdf)
 
-The supplement contains the material cited in Sections II–IV of the manuscript. Notation follows the manuscript; references are numbered independently.
+The supplement gives the operating model, derivations, and experimental methods for Sections II–IV of the Letter. Equations, tables, and references are numbered independently.
 
 | Section | Contents |
 | --- | --- |
 | S1 | Complete Operating Model |
 | S2 | Supporting Derivations and Proofs |
 | S3 | Implementation and Evaluation Details |
+
+## Changes in v1.1
+
+This revision defines electricity purchases and sales separately and extends the proof of the cost bound to allow exports. It documents the timing and AC verification procedures, the evaluation of the training mechanisms, and the paired analysis of the full 136-bus test set. It also describes the 415-bus tests beyond the training range.
 
 ## Citation and versions
 
