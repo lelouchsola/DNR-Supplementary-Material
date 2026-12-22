@@ -11,7 +11,7 @@ This repository contains the supplementary material for **End-to-End Self-Superv
 ## Document
 
 - **Version:** v1.1
-- **PDF:** [DNR_Supplementary_Material_v1.1.pdf](DNR_Supplementary_Material_v1.1.pdf)
+- **PDF:** [DNR_Supplementary_Material_v1.1.pdf](DNR_Supplementary_Material.pdf)
 
 The supplement gives the operating model, derivations, and experimental methods for Sections II–IV of the Letter. Equations, tables, and references are numbered independently.
 
